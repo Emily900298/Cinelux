@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro CineLux</title>
+
+</head>
+
+<body>
+    <div>
+        <div>
+            <a href="index.html" id="home">HOME</a>
+            <a href="avaliar.html" id="avaliar">AVALIAR</a>
+            <a href="sobre.html" id="sobre">SOBRE</a>
+            <a href="contato.html" id="contato">CONTATO</a>
+        </div>
+        
+        <div>
+            <h1>CineLux</h1>
+            <p>Cadastre-se para avaliar seus filmes favoritos</p>
+
+        </div>
+
+        <div>
+            <form>
+                <div>
+                    <label for="nome">Nome Completo</label><br>
+                    <input type="text" id="nome" placeholder="Digite seu nome completo">
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="email">E-mail</label><br>
+                    <input type="email" id="email" placeholder="seu@email.com" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="usuario">Nome de Usuário</label><br>
+                    <input type="text" id="usuario" placeholder="Escolha um nome de usuário" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="senha">Senha</label><br>
+                    <input type="password" id="senha" placeholder="Crie uma senha segura" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="confirmar-senha">Confirmar Senha</label><br>
+                    <input type="password" id="confirmar-senha" placeholder="Digite novamente sua senha" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="email">E-mail</label><br>
+                    <input type="email" id="email" name="email" placeholder="exemplo@email.com" required
+                        autocomplete="email" />
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="telefone">Telefone</label><br>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(xx) xxxx-xxxx" autocomplete="tel" />
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="cidade">Cidade</label><br>
+                    <input type="text" id="cidade" name="cidade" placeholder="Sua cidade"
+                        autocomplete="address-level2" />
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="estado">Estado</label>
+                    <select id="estado" name="estado" aria-describedby="estadoHelp"><br>
+                        <option value="">Selecione seu estado</option>
+                        <option value="AC">Acre</option>
+                        <option value="AL">Alagoas</option>
+                        <option value="AP">Amapá</option>
+                        <option value="AM">Amazonas</option>
+                        <option value="BA">Bahia</option>
+                        <option value="CE">Ceará</option>
+                        <option value="DF">Distrito Federal</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="GO">Goiás</option>
+                        <option value="MA">Maranhão</option>
+                        <option value="MT">Mato Grosso</option>
+                        <option value="MS">Mato Grosso do Sul</option>
+                        <option value="MG">Minas Gerais</option>
+                        <option value="PA">Pará</option>
+                        <option value="PB">Paraíba</option>
+                        <option value="PR">Paraná</option>
+                        <option value="PE">Pernambuco</option>
+                        <option value="PI">Piauí</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="RN">Rio Grande do Norte</option>
+                        <option value="RS">Rio Grande do Sul</option>
+                        <option value="RO">Rondônia</option>
+                        <option value="RR">Roraima</option>
+                        <option value="SC">Santa Catarina</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="SE">Sergipe</option>
+                        <option value="TO">Tocantins</option>
+                    </select>
+                </div>
+                
+                <br>
+
+                <div>
+                    <label for="gênero">Preferência de gênero cinematográfico</label>
+                    <select id="gênero" name="gênero" aria-describedby="gêneroHelp"><br>
+                        <option value="">Selecione o gênero</option>
+                        <option value="Terror">Terror</option>
+                        <option value="Comédia">Comédia</option>
+                        <option value="Romance">Romance</option>
+                        <option value="Drama">Drama</option>
+                        <option value="Suspense">Suspense</option>
+                        <option value="Ação">Ação</option>
+                        <option value="Fantasia">Fantasia</option>
+                        <option value="Ficção científica">Ficção científica</option>
+                        <option value="Musical">Musical</option>
+                        <option value="Documentário">Documentário</option>
+                        <option value="Infantil">Infantil</option>
+                        <option value="Mistério">Mistério</option>
+                        <option value="CR">Comédia Romântica</option>
+                        <option value="Estrangeiros">Estrangeiros</option>
+                        <option value="Nacional">Nacionais</option>
+                        <option value="Histórico">Histórico</option>
+                        <option value="Faroeste">Faroeste</option>
+                        <option value="Policial">Policial</option>
+                        <option value="Criminal">Criminal</option>
+                        <option value="Anime">Anime</option>
+                        <option value="Emocionante">Emocionante</option>
+                        <option value="Perturbador">Perturbador</option>
+                        <option value="Gospel">Gospel</option>
+                        <option value="Superação">Superação</option>
+                        <option value="Super-Héroi">Super-Héroi</option>
+                    </select>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="Classificação indicativa">Classificação indicativa</label>
+                    <select id="Classificação" name="Classificação" aria-describedby="classificação">
+                        <option value="">Selecione a classificação</option>
+                        <option value="Livre">Livre</option>
+                        <option value="10+">10+</option>
+                        <option value="12+">12+</option>
+                        <option value="14+">14+</option>
+                        <option value="16+">16+</option>
+                        <option value="18+">18+</option>
+                    </select>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="data-nascimento">Data de Nascimento</label><br>
+                    <input type="date" id="data-nascimento" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="mensagem">Mensagem</label><br>
+                    <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..."
+                        rows="5"></textarea>
+                </div>
+
+                <br>
+
+                <button type="submit" class="btn">Criar Conta</button>
+            </form>
+
+            <div>
+                <p>Já tem uma conta? <a href="#">Faça login</a></p>
+            </div>
+        </div>
+        <div>
+            <footer>
+                <p>Whatsap: (19) 9999-9999</p>
+                <p>Email: Cinelux@gmail.com</p>
+                <p>Endereço: Rua Alegre - 193 - Parque da Imprensa - Mogi Mirim</p>
+            </footer>
+        </div>
+    </div>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</body>
+
+</html>
